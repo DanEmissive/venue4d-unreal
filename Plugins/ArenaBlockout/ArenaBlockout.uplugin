@@ -1,0 +1,13 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Arena Blockout",
+	"Description": "Arena venue blockout: LV_ArenaBlockout, its 35 meshes and 9 blockout materials, plus the Blender source and FBX exports in Design/.",
+	"Category": "venue4D Venues",
+	"CreatedBy": "venue4D",
+	"CanContainContent": true,
+	"EnabledByDefault": true,
+	"IsBetaVersion": false,
+	"Installed": false
+}

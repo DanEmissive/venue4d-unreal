@@ -1,0 +1,629 @@
+{
+  "schema_version": 2,
+  "plugin": "ArenaBlockout",
+  "content_root": "Content",
+  "source_root": "Design",
+  "level": "/ArenaBlockout/Maps/LV_ArenaBlockout",
+  "engine_baseline": "5.9",
+  "mesh_source_count": 35,
+  "stored_source_paths_are_relative": true,
+  "rebind_script": "Design/Tools/RebindArenaImportSources.py",
+  "external_package_dependencies": [
+    "/Engine/EditorResources/LightIcons/S_LightError",
+    "/Engine/EngineMaterials/WorldGridMaterial",
+    "/Engine/EngineSky/VolumetricClouds/m_SimpleVolumetricCloud_Inst",
+    "/Script/InterchangeEngine",
+    "/Script/InterchangeImport",
+    "/Script/InterchangePipelines",
+    "/Script/NavigationSystem"
+  ],
+  "verified_import_sources": [
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_01_Site",
+      "stored_relative_filename": "../../Design/Exports/Current/Arena_01_Site.fbx",
+      "source": "Design/Exports/Current/Arena_01_Site.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_02_Field",
+      "stored_relative_filename": "../../Design/Exports/Current/Arena_02_Field.fbx",
+      "source": "Design/Exports/Current/Arena_02_Field.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_03_Bowl",
+      "stored_relative_filename": "../../Design/Exports/Current/Arena_03_Bowl.fbx",
+      "source": "Design/Exports/Current/Arena_03_Bowl.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_04_Circulation",
+      "stored_relative_filename": "../../Design/Exports/Current/Arena_04_Circulation.fbx",
+      "source": "Design/Exports/Current/Arena_04_Circulation.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_05_Architecture",
+      "stored_relative_filename": "../../Design/Exports/Current/Arena_05_Architecture.fbx",
+      "source": "Design/Exports/Current/Arena_05_Architecture.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_06_Landmarks",
+      "stored_relative_filename": "../../Design/Exports/Current/Arena_06_Landmarks.fbx",
+      "source": "Design/Exports/Current/Arena_06_Landmarks.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_07_Graphics",
+      "stored_relative_filename": "../../Design/Exports/Current/Arena_07_Graphics.fbx",
+      "source": "Design/Exports/Current/Arena_07_Graphics.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_11_Arcaded_Terraces",
+      "stored_relative_filename": "../../Design/Exports/Current/Arena_11_Arcaded_Terraces.fbx",
+      "source": "Design/Exports/Current/Arena_11_Arcaded_Terraces.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_12_Hillside_Buildings",
+      "stored_relative_filename": "../../Design/Exports/Current/Arena_12_Hillside_Buildings.fbx",
+      "source": "Design/Exports/Current/Arena_12_Hillside_Buildings.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_13_Towers",
+      "stored_relative_filename": "../../Design/Exports/Current/Arena_13_Towers.fbx",
+      "source": "Design/Exports/Current/Arena_13_Towers.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_14_Perimeter_Architecture",
+      "stored_relative_filename": "../../Design/Exports/Current/Arena_14_Perimeter_Architecture.fbx",
+      "source": "Design/Exports/Current/Arena_14_Perimeter_Architecture.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_15_Facades_and_Supports",
+      "stored_relative_filename": "../../Design/Exports/Current/Arena_15_Facades_and_Supports.fbx",
+      "source": "Design/Exports/Current/Arena_15_Facades_and_Supports.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Southwest_Inn",
+      "stored_relative_filename": "../../Design/Exports/Current/Southwest_Inn.fbx",
+      "source": "Design/Exports/Current/Southwest_Inn.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/South_Clock_Hall",
+      "stored_relative_filename": "../../Design/Exports/Current/South_Clock_Hall.fbx",
+      "source": "Design/Exports/Current/South_Clock_Hall.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/South_Courtyard_Wing",
+      "stored_relative_filename": "../../Design/Exports/Current/South_Courtyard_Wing.fbx",
+      "source": "Design/Exports/Current/South_Courtyard_Wing.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/South_Domed_Hall",
+      "stored_relative_filename": "../../Design/Exports/Current/South_Domed_Hall.fbx",
+      "source": "Design/Exports/Current/South_Domed_Hall.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Southeast_Workshop",
+      "stored_relative_filename": "../../Design/Exports/Current/Southeast_Workshop.fbx",
+      "source": "Design/Exports/Current/Southeast_Workshop.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Southeast_Tallhouse",
+      "stored_relative_filename": "../../Design/Exports/Current/Southeast_Tallhouse.fbx",
+      "source": "Design/Exports/Current/Southeast_Tallhouse.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/South_Backstreet_A",
+      "stored_relative_filename": "../../Design/Exports/Current/South_Backstreet_A.fbx",
+      "source": "Design/Exports/Current/South_Backstreet_A.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/South_Backstreet_B",
+      "stored_relative_filename": "../../Design/Exports/Current/South_Backstreet_B.fbx",
+      "source": "Design/Exports/Current/South_Backstreet_B.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/South_Backstreet_C",
+      "stored_relative_filename": "../../Design/Exports/Current/South_Backstreet_C.fbx",
+      "source": "Design/Exports/Current/South_Backstreet_C.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/South_Backstreet_D",
+      "stored_relative_filename": "../../Design/Exports/Current/South_Backstreet_D.fbx",
+      "source": "Design/Exports/Current/South_Backstreet_D.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/East_Guildhall",
+      "stored_relative_filename": "../../Design/Exports/Current/East_Guildhall.fbx",
+      "source": "Design/Exports/Current/East_Guildhall.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/East_Domed_House",
+      "stored_relative_filename": "../../Design/Exports/Current/East_Domed_House.fbx",
+      "source": "Design/Exports/Current/East_Domed_House.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/East_Courtyard_Wing",
+      "stored_relative_filename": "../../Design/Exports/Current/East_Courtyard_Wing.fbx",
+      "source": "Design/Exports/Current/East_Courtyard_Wing.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/East_Tall_Palace",
+      "stored_relative_filename": "../../Design/Exports/Current/East_Tall_Palace.fbx",
+      "source": "Design/Exports/Current/East_Tall_Palace.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/East_Backstreet_A",
+      "stored_relative_filename": "../../Design/Exports/Current/East_Backstreet_A.fbx",
+      "source": "Design/Exports/Current/East_Backstreet_A.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/East_Backstreet_B",
+      "stored_relative_filename": "../../Design/Exports/Current/East_Backstreet_B.fbx",
+      "source": "Design/Exports/Current/East_Backstreet_B.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/West_Terrace_House",
+      "stored_relative_filename": "../../Design/Exports/Current/West_Terrace_House.fbx",
+      "source": "Design/Exports/Current/West_Terrace_House.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/West_Domed_Lodge",
+      "stored_relative_filename": "../../Design/Exports/Current/West_Domed_Lodge.fbx",
+      "source": "Design/Exports/Current/West_Domed_Lodge.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/West_Market_Hall",
+      "stored_relative_filename": "../../Design/Exports/Current/West_Market_Hall.fbx",
+      "source": "Design/Exports/Current/West_Market_Hall.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/West_High_House",
+      "stored_relative_filename": "../../Design/Exports/Current/West_High_House.fbx",
+      "source": "Design/Exports/Current/West_High_House.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/West_Backstreet_A",
+      "stored_relative_filename": "../../Design/Exports/Current/West_Backstreet_A.fbx",
+      "source": "Design/Exports/Current/West_Backstreet_A.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/West_Backstreet_B",
+      "stored_relative_filename": "../../Design/Exports/Current/West_Backstreet_B.fbx",
+      "source": "Design/Exports/Current/West_Backstreet_B.fbx"
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_19_Lighting_and_Raised_Gateways",
+      "stored_relative_filename": "../../Design/Exports/Current/Arena_19_Lighting_and_Raised_Gateways.fbx",
+      "source": "Design/Exports/Current/Arena_19_Lighting_and_Raised_Gateways.fbx"
+    }
+  ],
+  "files": [
+    {
+      "path": "Content/Maps/LV_ArenaBlockout.umap",
+      "sha256": "5c0ab6fc9c9cea0dc12b382352e8131168f245bdb831a4080b67348ae6dbba0d",
+      "bytes": 117162
+    },
+    {
+      "path": "Content/Meshes/Arena_01_Site.uasset",
+      "sha256": "267cc7dfc16233feb66e49dd92166fc621155c916199477a2f2e6835138c2b4d",
+      "bytes": 13074
+    },
+    {
+      "path": "Content/Meshes/Arena_02_Field.uasset",
+      "sha256": "f7262b767b7c0cc7b5409fe111cf23a916d01524fe52f5fc0efc913470baf298",
+      "bytes": 188133
+    },
+    {
+      "path": "Content/Meshes/Arena_03_Bowl.uasset",
+      "sha256": "2da54dc05a87cc28d3c51c25d45cfef300d43cefb7e7e1c41099581b458e4b51",
+      "bytes": 1084364
+    },
+    {
+      "path": "Content/Meshes/Arena_04_Circulation.uasset",
+      "sha256": "d9278241afeb6fb6132fe1ddb25d9d07f7687a877c0824465a2a7e4fbeeb7acc",
+      "bytes": 73389
+    },
+    {
+      "path": "Content/Meshes/Arena_05_Architecture.uasset",
+      "sha256": "b8a44fa378998be016ad37114e310d79d1a840bd00e44542c7e8cc213a055ab5",
+      "bytes": 199211
+    },
+    {
+      "path": "Content/Meshes/Arena_06_Landmarks.uasset",
+      "sha256": "a0b36202e5ee5a7b9ad032d2a1bf33a199c5e05ff1593bc8a8f3b3c22ce37a8b",
+      "bytes": 114371
+    },
+    {
+      "path": "Content/Meshes/Arena_07_Graphics.uasset",
+      "sha256": "28022a5436ab2e3eca1ebc6aca70e3e47fa4736a43febd951e73ff653ca1399a",
+      "bytes": 26662
+    },
+    {
+      "path": "Content/Meshes/Arena_11_Arcaded_Terraces.uasset",
+      "sha256": "b9052f2bfaa4835e8f68aa28c73cf8cdefb88a0fdcb426796db4482044dab820",
+      "bytes": 321941
+    },
+    {
+      "path": "Content/Meshes/Arena_12_Hillside_Buildings.uasset",
+      "sha256": "070edd46e5065a5f660e11c0fbc013036f608ca57e6955da9b6cbd3f233c819c",
+      "bytes": 342408
+    },
+    {
+      "path": "Content/Meshes/Arena_13_Towers.uasset",
+      "sha256": "ffaeb8548d4dc5064ce846b31001a7feb49b872447a78c850a43934136f7fa10",
+      "bytes": 45795
+    },
+    {
+      "path": "Content/Meshes/Arena_14_Perimeter_Architecture.uasset",
+      "sha256": "77d4faac7f477b3f234383227ecfadb03cd65c0d167f7faef502d5540cd98676",
+      "bytes": 228342
+    },
+    {
+      "path": "Content/Meshes/Arena_15_Facades_and_Supports.uasset",
+      "sha256": "b2f6a3ad27bc0ca26313af8d7483321edb17047aebfa07d5c6f3c62492105e06",
+      "bytes": 384061
+    },
+    {
+      "path": "Content/Meshes/Arena_19_Lighting_and_Raised_Gateways.uasset",
+      "sha256": "b8b91619f77acbac34ede9ac9975025d1c55ec6487adb1931201fb40aef8b27c",
+      "bytes": 360726
+    },
+    {
+      "path": "Content/Meshes/BO_DarkMetal.uasset",
+      "sha256": "1d3318c1ade743d4c1a3d5f31f85baacd464591137c5c9be6dae9f08d4c6ce77",
+      "bytes": 9085
+    },
+    {
+      "path": "Content/Meshes/BO_FieldWhite.uasset",
+      "sha256": "f9c6c0daf50e31fece82f130783575f451ec33c845088ed0a1c58867884ca24a",
+      "bytes": 9324
+    },
+    {
+      "path": "Content/Meshes/BO_Ground.uasset",
+      "sha256": "e8a6d322ae65b0a7c08ca088d2a01d9b87506931482bd6a1e57a4a35e0ca60f3",
+      "bytes": 9126
+    },
+    {
+      "path": "Content/Meshes/BO_Stone.uasset",
+      "sha256": "7b38f9a7d6a439a1cb2d68d3b63ce0090212fb6968ce9756631b8a106e35851c",
+      "bytes": 9366
+    },
+    {
+      "path": "Content/Meshes/BO_TeamBlue.uasset",
+      "sha256": "9e436d5c0fbdf3b395551c31e5e9da7cdc14fccf16a5a979b1e9c214e5416a50",
+      "bytes": 9776
+    },
+    {
+      "path": "Content/Meshes/BO_TeamOrange.uasset",
+      "sha256": "4d13286a390891031e5045b344d1e8c6fdf97a61520813ef7588d47517b1e269",
+      "bytes": 9811
+    },
+    {
+      "path": "Content/Meshes/BO_Trim.uasset",
+      "sha256": "6c759a4cbb6e2b8d6e0a1ed5b76352b859867a7670e9146086aaf2ea6e38b6e1",
+      "bytes": 9325
+    },
+    {
+      "path": "Content/Meshes/BO_Turf.uasset",
+      "sha256": "a2541145f68529ac4187d47b650eddc602f3bd32a2bc9b59432ce3a90de19c4b",
+      "bytes": 9375
+    },
+    {
+      "path": "Content/Meshes/BO_TurfStripe.uasset",
+      "sha256": "b0ba26fa0111af184218f076b0a1b51d4a159b0dc50d92f0e826afd11c084370",
+      "bytes": 9495
+    },
+    {
+      "path": "Content/Meshes/East_Backstreet_A.uasset",
+      "sha256": "85c165534a12f78319879eacf1f6023b990b2bb6e3566dfe1483c064cf2e142a",
+      "bytes": 42554
+    },
+    {
+      "path": "Content/Meshes/East_Backstreet_B.uasset",
+      "sha256": "f7c17c6ae5c562b837ffb4fa189c0f74bbac8de12c9157fe96b4038890299e71",
+      "bytes": 45429
+    },
+    {
+      "path": "Content/Meshes/East_Courtyard_Wing.uasset",
+      "sha256": "0ab354e24e838a4ffc9f8cab87fdeb9c9a0f45bd153058c71e93762543c99d08",
+      "bytes": 40254
+    },
+    {
+      "path": "Content/Meshes/East_Domed_House.uasset",
+      "sha256": "cf27aea43bd031e0303f927e066b598efd2ba9ff5f57f6aa06fa77511ae5022a",
+      "bytes": 54090
+    },
+    {
+      "path": "Content/Meshes/East_Guildhall.uasset",
+      "sha256": "52cb3448bb204f378b7900f33a164819bdc49f8ea3c9917d51a07ca18bbed71b",
+      "bytes": 55344
+    },
+    {
+      "path": "Content/Meshes/East_Tall_Palace.uasset",
+      "sha256": "973e63e7535002cfc9aa5fb9d75c4b2804f56f8d4cec3bf3119f1316ac5913d0",
+      "bytes": 58522
+    },
+    {
+      "path": "Content/Meshes/South_Backstreet_A.uasset",
+      "sha256": "886decf8f1ae3a7a5c1d686b0138880ccd96d45a47a155560e30f6a4c8663527",
+      "bytes": 46197
+    },
+    {
+      "path": "Content/Meshes/South_Backstreet_B.uasset",
+      "sha256": "cbbff654047e44f209c6d73e6614d460ca1d9b788b6ac0e3da08a7ff254b1d05",
+      "bytes": 46513
+    },
+    {
+      "path": "Content/Meshes/South_Backstreet_C.uasset",
+      "sha256": "355925dfc7a0e6d27302e7b9a837e2392bc73c29db9f737f38d103e7df7a9253",
+      "bytes": 41655
+    },
+    {
+      "path": "Content/Meshes/South_Backstreet_D.uasset",
+      "sha256": "79137561b5b2de3df444e9889cfe28cae438d626dc942db25682114771d7c144",
+      "bytes": 59001
+    },
+    {
+      "path": "Content/Meshes/South_Clock_Hall.uasset",
+      "sha256": "872b2128818bb8087fe85fe93c7459b57b5946838fdb6784fa88458a71f76006",
+      "bytes": 50811
+    },
+    {
+      "path": "Content/Meshes/South_Courtyard_Wing.uasset",
+      "sha256": "6b0847e437af6f7a7703f18ae5b2d67148d815bcf8404ba8031ab3c2907718a3",
+      "bytes": 33587
+    },
+    {
+      "path": "Content/Meshes/South_Domed_Hall.uasset",
+      "sha256": "22336fa4aae66c8cfe6b50e885e70a47abf49899fd3aa852345ed5e038ad06d8",
+      "bytes": 62093
+    },
+    {
+      "path": "Content/Meshes/Southeast_Tallhouse.uasset",
+      "sha256": "451d1ebb4416a85d17b0a140d01d0c3542c83e70a618369f8b1ceed99a149f05",
+      "bytes": 48816
+    },
+    {
+      "path": "Content/Meshes/Southeast_Workshop.uasset",
+      "sha256": "85af1029b73760e12767b6c382bf4d4befbafe2371bd5227209838bccf5092b3",
+      "bytes": 41797
+    },
+    {
+      "path": "Content/Meshes/Southwest_Inn.uasset",
+      "sha256": "4ff5555ce6445474b7d79dd93d135595597f5972053cc3d287b7d7016805b9f6",
+      "bytes": 40136
+    },
+    {
+      "path": "Content/Meshes/West_Backstreet_A.uasset",
+      "sha256": "bdb1890b4aa97a81ee79dd6cdc307654d16e55a31b5dd39c110fc40d41369d32",
+      "bytes": 37104
+    },
+    {
+      "path": "Content/Meshes/West_Backstreet_B.uasset",
+      "sha256": "9c3fa381b7a7a9281621b999af2fa6a97ac634812dc634d4342876beb1750c66",
+      "bytes": 50376
+    },
+    {
+      "path": "Content/Meshes/West_Domed_Lodge.uasset",
+      "sha256": "461cd6f7c3a1471ffe564fa66fd22a6aeac4f0d72d02f82f4495c8fbdc8be925",
+      "bytes": 59796
+    },
+    {
+      "path": "Content/Meshes/West_High_House.uasset",
+      "sha256": "06a0834060bef5083ca33184c1a3b82679c4e0292aa4fd5d33df8f82dbb41ff0",
+      "bytes": 42945
+    },
+    {
+      "path": "Content/Meshes/West_Market_Hall.uasset",
+      "sha256": "c4afde5199520a7d1239668a3b892460b1380d57cc93a9b6366f1f4a5fa64668",
+      "bytes": 41076
+    },
+    {
+      "path": "Content/Meshes/West_Terrace_House.uasset",
+      "sha256": "3a9348ea33cd6a561b09cccf70fc8a441372b9404af0e64959cba1fae6f7ce5f",
+      "bytes": 47623
+    },
+    {
+      "path": "Design/Exports/Current/Arena_01_Site.fbx",
+      "sha256": "f21d2abfebf3acd8b0503e9c7e5d4e81623afb396ad1069a1e21c36badbb3877",
+      "bytes": 15180
+    },
+    {
+      "path": "Design/Exports/Current/Arena_02_Field.fbx",
+      "sha256": "1942b8f9b9159da0c4f5b4f91659884557c466def9202c9c05ff5bc619ac945c",
+      "bytes": 220876
+    },
+    {
+      "path": "Design/Exports/Current/Arena_03_Bowl.fbx",
+      "sha256": "6c53b1acc82aac78cb08a721bd916901139a9f6782ebf174347d9977cd1b2c9b",
+      "bytes": 1259260
+    },
+    {
+      "path": "Design/Exports/Current/Arena_04_Circulation.fbx",
+      "sha256": "4f759c7e6700a436f6b3ae7366c9f0ee410d1afeae87ad97083cb1849cc65af6",
+      "bytes": 62092
+    },
+    {
+      "path": "Design/Exports/Current/Arena_05_Architecture.fbx",
+      "sha256": "72303250f43b0c24f64ec1be3e69ac40ae9e58b78847849b007ea7feaeca0110",
+      "bytes": 62060
+    },
+    {
+      "path": "Design/Exports/Current/Arena_06_Landmarks.fbx",
+      "sha256": "4a8b7b9a12417700f85dbecb621a92fbd5e80fcb76fbecd9f72676ca15c1aafe",
+      "bytes": 85980
+    },
+    {
+      "path": "Design/Exports/Current/Arena_07_Graphics.fbx",
+      "sha256": "9d35736243327b57f117af27c431f60838d4533e3211bf9e5839b1ab74988d03",
+      "bytes": 24268
+    },
+    {
+      "path": "Design/Exports/Current/Arena_11_Arcaded_Terraces.fbx",
+      "sha256": "50e797dab8e9037f04720956bd60c8279850fef02a50077e69b8597788a68683",
+      "bytes": 187388
+    },
+    {
+      "path": "Design/Exports/Current/Arena_12_Hillside_Buildings.fbx",
+      "sha256": "f5d4a72cd02863de835720eac839d0e7b968e3fc0f8a410450f76459c9de1f9c",
+      "bytes": 156300
+    },
+    {
+      "path": "Design/Exports/Current/Arena_13_Towers.fbx",
+      "sha256": "a8a34e715fc93afffa8d51bf9876e2404db9e56dbe2d7135aa19a8d436c3d272",
+      "bytes": 39756
+    },
+    {
+      "path": "Design/Exports/Current/Arena_14_Perimeter_Architecture.fbx",
+      "sha256": "db6e0b99ec4ea399432adfbd175bf95ff8a5c0466841c22cb9b2ab3e9ebc7ea1",
+      "bytes": 93740
+    },
+    {
+      "path": "Design/Exports/Current/Arena_15_Facades_and_Supports.fbx",
+      "sha256": "31b7ff2f679b6ea02eb38b01572f5cb447e713951763c5c4dbf70e4726bbe85f",
+      "bytes": 257372
+    },
+    {
+      "path": "Design/Exports/Current/Arena_19_Lighting_and_Raised_Gateways.fbx",
+      "sha256": "82da5a762db8e52e9ca8277194892145ae388fee19e32e0a73cffdac721d2b6f",
+      "bytes": 369324
+    },
+    {
+      "path": "Design/Exports/Current/East_Backstreet_A.fbx",
+      "sha256": "c5c28462abef3a851e8e41de1c910e5b84c50bec90487a060b090cf80f2088f5",
+      "bytes": 35356
+    },
+    {
+      "path": "Design/Exports/Current/East_Backstreet_B.fbx",
+      "sha256": "b04dec9bb50ed82691a7740379bd90535c24d734c63a752c90133aa77a6f9549",
+      "bytes": 41916
+    },
+    {
+      "path": "Design/Exports/Current/East_Courtyard_Wing.fbx",
+      "sha256": "a1da22b94089f544ae80c12e37419520fa8c254920161ad80469e16502bad6bf",
+      "bytes": 34108
+    },
+    {
+      "path": "Design/Exports/Current/East_Domed_House.fbx",
+      "sha256": "0baa42eb97aede7ebdbc7dd65e65033dc1b5dcaf3d31f7b76945e0a30cb6114a",
+      "bytes": 46892
+    },
+    {
+      "path": "Design/Exports/Current/East_Guildhall.fbx",
+      "sha256": "e7edb8ab62e8942fe0dfdd3526f8cb1f5a9838487fa521f5ee70332acbd6a658",
+      "bytes": 44476
+    },
+    {
+      "path": "Design/Exports/Current/East_Tall_Palace.fbx",
+      "sha256": "cd41f923ae1aa51bbc5569a158351cb0a87e75a42226741382e938a44217a2e1",
+      "bytes": 48220
+    },
+    {
+      "path": "Design/Exports/Current/manifest.json",
+      "sha256": "4bda07dc3850c08a7d50792bc9d69449c2d1bbf295031906e5f2c1d6105408b9",
+      "bytes": 338621
+    },
+    {
+      "path": "Design/Exports/Current/South_Backstreet_A.fbx",
+      "sha256": "b936d6e5b8785525bc0801156d8ce9cf73b46a69e4c3c599a7ee340c11de970e",
+      "bytes": 38236
+    },
+    {
+      "path": "Design/Exports/Current/South_Backstreet_B.fbx",
+      "sha256": "a53a2f79d209b1ca1fe5cb3dd1ad13fee1716b07f951b6e6cfe7658332efe672",
+      "bytes": 38092
+    },
+    {
+      "path": "Design/Exports/Current/South_Backstreet_C.fbx",
+      "sha256": "2dbb9765ebd7710e87a918ce1669d766091f6cb48c1e1b39007e3cc720b6fb01",
+      "bytes": 35532
+    },
+    {
+      "path": "Design/Exports/Current/South_Backstreet_D.fbx",
+      "sha256": "54e6e34f0560bc030143076644abe385545c54ffe146866a6b953845d9e6ebf2",
+      "bytes": 48332
+    },
+    {
+      "path": "Design/Exports/Current/South_Clock_Hall.fbx",
+      "sha256": "dc2a5bd11c4890e6f59e3641d1931fc742194e421a64ad027afc66694cb3df21",
+      "bytes": 42588
+    },
+    {
+      "path": "Design/Exports/Current/South_Courtyard_Wing.fbx",
+      "sha256": "8317c0ccf806dddc74a4032acdb209955d21182ee81d4c2794274be77b425e83",
+      "bytes": 30220
+    },
+    {
+      "path": "Design/Exports/Current/South_Domed_Hall.fbx",
+      "sha256": "40e912ac580ae0a6b6ad6e462b89ab2cc1166fa2f35793bbabe3317e39dec1f9",
+      "bytes": 51996
+    },
+    {
+      "path": "Design/Exports/Current/Southeast_Tallhouse.fbx",
+      "sha256": "fe06db76c8e4427f2208b198ed6edae621fa8867aa841b41f2f7ac2a2592db83",
+      "bytes": 39548
+    },
+    {
+      "path": "Design/Exports/Current/Southeast_Workshop.fbx",
+      "sha256": "a13826a5781dd42672b0744e1f8c26531f90590cf7e2084a5bc8281bfc647942",
+      "bytes": 35340
+    },
+    {
+      "path": "Design/Exports/Current/Southwest_Inn.fbx",
+      "sha256": "5172cfb2882baf1597ef4ed0e08aa43d33639c1ae45bebd64a04b08efb6d7d1e",
+      "bytes": 33964
+    },
+    {
+      "path": "Design/Exports/Current/West_Backstreet_A.fbx",
+      "sha256": "f0b6ba600d4a8ad4b68293467d138fca34b258d72cd1e0d3ba5bd9d7db585366",
+      "bytes": 36236
+    },
+    {
+      "path": "Design/Exports/Current/West_Backstreet_B.fbx",
+      "sha256": "a265c78df84e75927f6bd144bff2d0193df995f6fd5b2d0269f4c37f5c24a0c2",
+      "bytes": 40684
+    },
+    {
+      "path": "Design/Exports/Current/West_Domed_Lodge.fbx",
+      "sha256": "82e8e771774ded43f5f2ccb9e68ce177b5942e65d6a6bfb51dea08ea187e617c",
+      "bytes": 48924
+    },
+    {
+      "path": "Design/Exports/Current/West_High_House.fbx",
+      "sha256": "27fba439455d945af95f684d554fc1f7aa24f971ab615f25c29023f3a49f875d",
+      "bytes": 41436
+    },
+    {
+      "path": "Design/Exports/Current/West_Market_Hall.fbx",
+      "sha256": "4529b4d171a08bc16ce0042629a05c8c602d1699fb3136cbe6df5e0c20b895b6",
+      "bytes": 34684
+    },
+    {
+      "path": "Design/Exports/Current/West_Terrace_House.fbx",
+      "sha256": "4b1f5dbc4f84aeabdba9e8056ae2177c259b0404c7d1190e719d8eceb3b6fd25",
+      "bytes": 38860
+    },
+    {
+      "path": "Design/Source/Arena_Blockout.blend",
+      "sha256": "b8e29979a54a9d36833f7d9b9be406889db464bee20d19ab3ba1dcb688ddaa76",
+      "bytes": 3339647
+    },
+    {
+      "path": "Design/Tools/arena_paths.py",
+      "sha256": "46ee7bde9dd17c288d1ba2915e97d67b6d210e3b3fdf80141262817a959b0c86",
+      "bytes": 694
+    },
+    {
+      "path": "Design/Tools/RebindArenaImportSources.py",
+      "sha256": "756c3eaee833e1074254550a5e8bd293256d0f4411f6b1411d65932d7e4dfbb1",
+      "bytes": 3016
+    },
+    {
+      "path": "Design/Tools/ReimportCorrectedMeshes.py",
+      "sha256": "f3285d1ec607baadbcc62f6aade17bde288dd75b7df2daa151c5a9f20ae77dab",
+      "bytes": 2399
+    },
+    {
+      "path": "Design/Tools/VerifyArenaPortability.py",
+      "sha256": "419e51f816bad8ede6fd1847b8ff9b0f5fcb370b962bff002deea9b21061d5fa",
+      "bytes": 2679
+    }
+  ]
+}

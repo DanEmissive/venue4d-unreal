@@ -1,0 +1,191 @@
+{
+  "verified": true,
+  "mesh_count": 35,
+  "source_root": "Design/Exports/Current",
+  "sources": [
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_01_Site",
+      "source": "Design/Exports/Current/Arena_01_Site.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_02_Field",
+      "source": "Design/Exports/Current/Arena_02_Field.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_03_Bowl",
+      "source": "Design/Exports/Current/Arena_03_Bowl.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_04_Circulation",
+      "source": "Design/Exports/Current/Arena_04_Circulation.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_05_Architecture",
+      "source": "Design/Exports/Current/Arena_05_Architecture.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_06_Landmarks",
+      "source": "Design/Exports/Current/Arena_06_Landmarks.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_07_Graphics",
+      "source": "Design/Exports/Current/Arena_07_Graphics.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_11_Arcaded_Terraces",
+      "source": "Design/Exports/Current/Arena_11_Arcaded_Terraces.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_12_Hillside_Buildings",
+      "source": "Design/Exports/Current/Arena_12_Hillside_Buildings.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_13_Towers",
+      "source": "Design/Exports/Current/Arena_13_Towers.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_14_Perimeter_Architecture",
+      "source": "Design/Exports/Current/Arena_14_Perimeter_Architecture.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_15_Facades_and_Supports",
+      "source": "Design/Exports/Current/Arena_15_Facades_and_Supports.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Southwest_Inn",
+      "source": "Design/Exports/Current/Southwest_Inn.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/South_Clock_Hall",
+      "source": "Design/Exports/Current/South_Clock_Hall.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/South_Courtyard_Wing",
+      "source": "Design/Exports/Current/South_Courtyard_Wing.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/South_Domed_Hall",
+      "source": "Design/Exports/Current/South_Domed_Hall.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Southeast_Workshop",
+      "source": "Design/Exports/Current/Southeast_Workshop.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Southeast_Tallhouse",
+      "source": "Design/Exports/Current/Southeast_Tallhouse.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/South_Backstreet_A",
+      "source": "Design/Exports/Current/South_Backstreet_A.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/South_Backstreet_B",
+      "source": "Design/Exports/Current/South_Backstreet_B.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/South_Backstreet_C",
+      "source": "Design/Exports/Current/South_Backstreet_C.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/South_Backstreet_D",
+      "source": "Design/Exports/Current/South_Backstreet_D.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/East_Guildhall",
+      "source": "Design/Exports/Current/East_Guildhall.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/East_Domed_House",
+      "source": "Design/Exports/Current/East_Domed_House.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/East_Courtyard_Wing",
+      "source": "Design/Exports/Current/East_Courtyard_Wing.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/East_Tall_Palace",
+      "source": "Design/Exports/Current/East_Tall_Palace.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/East_Backstreet_A",
+      "source": "Design/Exports/Current/East_Backstreet_A.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/East_Backstreet_B",
+      "source": "Design/Exports/Current/East_Backstreet_B.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/West_Terrace_House",
+      "source": "Design/Exports/Current/West_Terrace_House.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/West_Domed_Lodge",
+      "source": "Design/Exports/Current/West_Domed_Lodge.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/West_Market_Hall",
+      "source": "Design/Exports/Current/West_Market_Hall.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/West_High_House",
+      "source": "Design/Exports/Current/West_High_House.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/West_Backstreet_A",
+      "source": "Design/Exports/Current/West_Backstreet_A.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/West_Backstreet_B",
+      "source": "Design/Exports/Current/West_Backstreet_B.fbx",
+      "saved": true
+    },
+    {
+      "asset": "/ArenaBlockout/Meshes/Arena_19_Lighting_and_Raised_Gateways",
+      "source": "Design/Exports/Current/Arena_19_Lighting_and_Raised_Gateways.fbx",
+      "saved": true
+    }
+  ],
+  "external_package_dependencies": [
+    "/Engine/EditorResources/LightIcons/S_LightError",
+    "/Engine/EngineMaterials/WorldGridMaterial",
+    "/Engine/EngineSky/VolumetricClouds/m_SimpleVolumetricCloud_Inst",
+    "/Script/InterchangeEngine",
+    "/Script/InterchangeImport",
+    "/Script/InterchangePipelines",
+    "/Script/NavigationSystem"
+  ]
+}

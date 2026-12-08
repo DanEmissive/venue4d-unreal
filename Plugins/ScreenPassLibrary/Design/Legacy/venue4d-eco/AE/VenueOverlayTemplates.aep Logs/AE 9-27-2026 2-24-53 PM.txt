@@ -1,0 +1,17 @@
+Adobe After Effects v26.5 Windows 64 render log for project “VenueOverlayTemplates.aep”
+
+Rendering started on 9/27/2026 at 2:24:53 PM
+
+  9/27/2026 2:24:53 PM: Starting composition “Pulse_Demo_MASTER_2048x2048_5994_v001 - Preview”.
+
+  Output To: C:\dev\v4d\venue4d-eco\Saved\Validation\AE-Tests\ScreenPassStepped_24_[#####].png  After Effects warning: Undo group mismatch, will attempt to fix.  9/27/2026 2:24:56 PM: Finished composition “Pulse_Demo_MASTER_2048x2048_5994_v001 - Preview”.
+
+
+  9/27/2026 2:24:56 PM: Starting composition “Pulse_Demo_MASTER_2048x2048_5994_v001 - Preview”.
+
+  Output To: C:\dev\v4d\venue4d-eco\Saved\Validation\AE-Tests\ScreenPassStepped_424_[#####].png    9/27/2026 2:24:58 PM: Finished composition “Pulse_Demo_MASTER_2048x2048_5994_v001 - Preview”.
+
+
+  Total Time Elapsed: 5 Seconds
+Log closed on 9/27/2026 at 2:24:58 PM
+

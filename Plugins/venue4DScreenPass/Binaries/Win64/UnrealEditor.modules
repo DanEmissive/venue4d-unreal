@@ -1,0 +1,8 @@
+{
+	"BuildId": "60738873",
+	"Modules": 
+	{
+		"Venue4DScreenPass": "UnrealEditor-Venue4DScreenPass.dll",
+		"Venue4DScreenPassEditor": "UnrealEditor-Venue4DScreenPassEditor.dll"
+	}
+}

@@ -1,0 +1,31 @@
+# Unreal generated folders
+Intermediate/
+Saved/
+DerivedDataCache/
+Plugins/**/Intermediate/
+
+# Binaries/ is committed (DLLs through LFS) so people without Visual Studio can open the project.
+# Debug symbols are large and come back with any build.
+*.pdb
+
+# IDE and generated project files
+.vs/
+.idea/
+*.sln
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+.vsconfig
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Blender auto-backups (the .blend itself goes through LFS)
+*.blend1
+*.blend2
+
+# Per-machine config overrides
+Config/User*.ini

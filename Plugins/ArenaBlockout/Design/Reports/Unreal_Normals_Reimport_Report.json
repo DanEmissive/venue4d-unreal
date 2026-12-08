@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "meshes": [
+    {
+      "asset": "/Game/ArenaBlockout/Meshes/Arena_03_Bowl",
+      "saved": true,
+      "material_slots_preserved": 4
+    },
+    {
+      "asset": "/Game/ArenaBlockout/Meshes/Arena_05_Architecture",
+      "saved": true,
+      "material_slots_preserved": 2
+    },
+    {
+      "asset": "/Game/ArenaBlockout/Meshes/Arena_11_Arcaded_Terraces",
+      "saved": true,
+      "material_slots_preserved": 2
+    },
+    {
+      "asset": "/Game/ArenaBlockout/Meshes/Arena_12_Hillside_Buildings",
+      "saved": true,
+      "material_slots_preserved": 3
+    },
+    {
+      "asset": "/Game/ArenaBlockout/Meshes/Arena_14_Perimeter_Architecture",
+      "saved": true,
+      "material_slots_preserved": 2
+    },
+    {
+      "asset": "/Game/ArenaBlockout/Meshes/Arena_15_Facades_and_Supports",
+      "saved": true,
+      "material_slots_preserved": 1
+    }
+  ]
+}

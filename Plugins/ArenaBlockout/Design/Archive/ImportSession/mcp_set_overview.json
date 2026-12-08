@@ -1,0 +1,1 @@
+{"method":"tools/call","params":{"name":"call_tool","arguments":{"toolset_name":"EditorToolset.EditorAppToolset","tool_name":"SetCameraTransform","arguments":{"transform":{"location":{"x":21000,"y":27000,"z":19000},"rotation":{"pitch":-28,"yaw":-128,"roll":0}}}}}}

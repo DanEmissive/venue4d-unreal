@@ -1,0 +1,20 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Pulse",
+	"Description": "Pulse matchup scene: LV_Pulse, its Motion Design sequence, and the set pieces and materials only Pulse uses.",
+	"Category": "venue4D Scenes",
+	"CreatedBy": "venue4D",
+	"CanContainContent": true,
+	"EnabledByDefault": true,
+	"IsBetaVersion": false,
+	"Installed": false,
+	"Plugins": [
+		{ "Name": "Avalanche", "Enabled": true },
+		{ "Name": "DatasmithContent", "Enabled": true },
+		{ "Name": "Helmets", "Enabled": true },
+		{ "Name": "venue4DFonts", "Enabled": true },
+		{ "Name": "venue4DMaterial", "Enabled": true }
+	]
+}

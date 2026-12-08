@@ -1,0 +1,32 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0-prototype",
+  "FriendlyName": "venue4D ScreenPass",
+  "Description": "Editable screen-space overlays imported from a constrained After Effects profile.",
+  "Category": "Motion Graphics",
+  "CanContainContent": true,
+  "EnabledByDefault": true,
+  "IsBetaVersion": true,
+  "Modules": [
+    {
+      "Name": "Venue4DScreenPass",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    },
+    {
+      "Name": "Venue4DScreenPassEditor",
+      "Type": "Editor",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "Plugins": [
+    {
+      "TargetAllowList": [
+        "Editor"
+      ],
+      "Name": "LevelSequenceEditor",
+      "Enabled": true
+    }
+  ]
+}

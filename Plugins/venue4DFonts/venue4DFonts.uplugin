@@ -1,0 +1,13 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "venue4D Fonts",
+	"Description": "Shared Unreal font families for 3D text and UI: Barlow Condensed, Refinery and Antonio.",
+	"Category": "venue4D Shared",
+	"CreatedBy": "venue4D",
+	"CanContainContent": true,
+	"EnabledByDefault": true,
+	"IsBetaVersion": false,
+	"Installed": false
+}

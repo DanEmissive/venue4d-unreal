@@ -1,0 +1,16 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Helmets",
+	"Description": "Football helmet: mesh, shell, facemask and pad materials, textures and the team logo chip. Shared by any scene.",
+	"Category": "venue4D Props",
+	"CreatedBy": "venue4D",
+	"CanContainContent": true,
+	"EnabledByDefault": true,
+	"IsBetaVersion": false,
+	"Installed": false,
+	"Plugins": [
+		{ "Name": "venue4DMaterial", "Enabled": true }
+	]
+}

@@ -1,0 +1,61 @@
+{
+  "BuildId": "60738873",
+  "Modules": {
+    "Venue4DScreenPass": {
+      "Classes": [
+        "ScreenPassActor",
+        "ScreenPassAnimation",
+        "ScreenPassAnimationSection",
+        "ScreenPassAnimationTrack",
+        "ScreenPassAsset",
+        "ScreenPassClipSection",
+        "ScreenPassClipTrack",
+        "ScreenPassDataProvider",
+        "ScreenPassImageCache",
+        "ScreenPassImageSource",
+        "ScreenPassRuntimeSettings",
+        "ScreenPassTextureActor"
+      ],
+      "Structs": [
+        "ScreenPassAppliedTarget",
+        "ScreenPassCachedImage",
+        "ScreenPassClipTemplate",
+        "ScreenPassContent",
+        "ScreenPassFloatChannel",
+        "ScreenPassMaterialTarget",
+        "ScreenPassTextFitSettings"
+      ],
+      "Enums": [
+        "EScreenPassBindingKind",
+        "EScreenPassFit",
+        "EScreenPassImageFit",
+        "EScreenPassTextAlignment",
+        "EScreenPassTextFitMode"
+      ],
+      "Delegates": [],
+      "ScriptNames": {}
+    },
+    "Venue4DScreenPassEditor": {
+      "Classes": [
+        "ActorFactoryScreenPass",
+        "ScreenPassAssetEditingLibrary",
+        "ScreenPassBindingTestProvider",
+        "ScreenPassFactory",
+        "ScreenPassFontLibrary",
+        "ScreenPassImportLibrary",
+        "ScreenPassLayerDetails",
+        "ScreenPassMaterialBuildLibrary",
+        "ScreenPassSettings",
+        "ScreenPassWorkflowLibrary"
+      ],
+      "Structs": [
+        "ScreenPassImportResult"
+      ],
+      "Enums": [
+        "EScreenPassImportAction"
+      ],
+      "Delegates": [],
+      "ScriptNames": {}
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"method":"tools/call","params":{"name":"call_tool","arguments":{"toolset_name":"editor_toolset.toolsets.asset.AssetTools","tool_name":"find_assets","arguments":{"folder_path":"/Engine/Maps/Templates","name":"","asset_type":{"refPath":"/Script/Engine.World"}}}}}

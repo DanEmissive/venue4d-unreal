@@ -1,0 +1,19 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "ScreenPass Library",
+	"Description": "AE-authored 2D overlays for venue4D ScreenPass: the After Effects template library and its exports in Design/, and the imported SP_ overlay assets.",
+	"Category": "venue4D Overlays",
+	"CreatedBy": "venue4D",
+	"CanContainContent": true,
+	"EnabledByDefault": true,
+	"IsBetaVersion": false,
+	"Installed": false,
+	"Plugins": [
+		{
+			"Name": "venue4DScreenPass",
+			"Enabled": true
+		}
+	]
+}

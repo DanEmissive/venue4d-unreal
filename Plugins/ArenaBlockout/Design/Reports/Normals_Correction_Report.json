@@ -1,0 +1,14 @@
+{
+  "corrected_objects": 345,
+  "treads_verified": 12544,
+  "remaining_bad_treads": 0,
+  "remaining_inward_closed_surfaces": [],
+  "affected_meshes": [
+    "Arena_03_Bowl",
+    "Arena_05_Architecture",
+    "Arena_11_Arcaded_Terraces",
+    "Arena_12_Hillside_Buildings",
+    "Arena_14_Perimeter_Architecture",
+    "Arena_15_Facades_and_Supports"
+  ]
+}

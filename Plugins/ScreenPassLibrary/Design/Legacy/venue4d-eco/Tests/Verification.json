@@ -1,0 +1,1384 @@
+{
+  "valid": [
+    {
+      "name": "T00003_Heavyweight_MASTER_2048x2048_5994_v001",
+      "id": 773,
+      "width": 2048,
+      "height": 2048,
+      "frameRate": 59.9400024414062,
+      "duration": 6.00600600600601,
+      "workAreaStart": 0,
+      "coverage": "Division slate; full-width character reveal, secondary brand text, opposed sliding slash accents. Entrance 0-0.9s, hold 1.5-4.6s, exit 4.6-5.4s.",
+      "export": {
+        "path": "C:\\dev\\v4d\\venue4d-eco\\Design\\Tests\\T00003_Heavyweight_MASTER_2048x2048_5994_v001.v4do",
+        "layers": 6,
+        "frames": 362,
+        "fonts": "ProgramNarOT-Black"
+      },
+      "fonts": [
+        {
+          "layer": "LABEL | Lower echo",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 26
+        },
+        {
+          "layer": "LABEL | Upper echo",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 26
+        },
+        {
+          "layer": "TITLE | Division",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 301.112579345703
+        },
+        {
+          "layer": "LABEL | Brand",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 96.1133422851562
+        }
+      ],
+      "references": [
+        {
+          "frame": 0,
+          "time": 0,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00003_Heavyweight_MASTER_2048x2048_5994_v001_f0.png",
+          "alphaBounds": null
+        },
+        {
+          "frame": 30,
+          "time": 0.5005004801147,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00003_Heavyweight_MASTER_2048x2048_5994_v001_f30.png",
+          "alphaBounds": [
+            195,
+            598,
+            1758,
+            1370
+          ]
+        },
+        {
+          "frame": 90,
+          "time": 1.50150144034409,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00003_Heavyweight_MASTER_2048x2048_5994_v001_f90.png",
+          "alphaBounds": [
+            373,
+            598,
+            1674,
+            1451
+          ]
+        },
+        {
+          "frame": 240,
+          "time": 4.00400384091758,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00003_Heavyweight_MASTER_2048x2048_5994_v001_f240.png",
+          "alphaBounds": [
+            373,
+            598,
+            1674,
+            1451
+          ]
+        },
+        {
+          "frame": 300,
+          "time": 5.00500480114698,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00003_Heavyweight_MASTER_2048x2048_5994_v001_f300.png",
+          "alphaBounds": [
+            373,
+            598,
+            1433,
+            1451
+          ]
+        },
+        {
+          "frame": 330,
+          "time": 5.50550528126168,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00003_Heavyweight_MASTER_2048x2048_5994_v001_f330.png",
+          "alphaBounds": null
+        }
+      ],
+      "templateId": "T00003",
+      "safeZone": {
+        "bounds": [
+          304,
+          424,
+          1744,
+          1624
+        ],
+        "holdFrames": [
+          90,
+          275
+        ],
+        "checkedText": [
+          "LABEL | Lower echo",
+          "LABEL | Upper echo",
+          "TITLE | Division",
+          "LABEL | Brand"
+        ]
+      },
+      "blocked": [
+        "Brand is editable text, not an exact logo reproduction. Background belongs to Unreal."
+      ],
+      "verification": [
+        "hold frames pixel-identical",
+        "all animation channel sample counts correct",
+        "text scale positive/uniform and rotation zero",
+        "PNG dimensions and alpha verified",
+        "start and post-exit alpha empty"
+      ]
+    },
+    {
+      "name": "T00004_Versus_MASTER_2048x2048_5994_v001",
+      "id": 845,
+      "width": 2048,
+      "height": 2048,
+      "frameRate": 59.9400024414062,
+      "duration": 6.00600600600601,
+      "workAreaStart": 0,
+      "coverage": "Versus bumper; editable V S type, six staggered shards and two opposing horizontal bars. Text character rise, layer position and opacity.",
+      "export": {
+        "path": "C:\\dev\\v4d\\venue4d-eco\\Design\\Tests\\T00004_Versus_MASTER_2048x2048_5994_v001.v4do",
+        "layers": 9,
+        "frames": 362,
+        "fonts": null
+      },
+      "fonts": [
+        {
+          "layer": "TITLE | Versus",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 408.408599853516
+        }
+      ],
+      "references": [
+        {
+          "frame": 0,
+          "time": 0,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00004_Versus_MASTER_2048x2048_5994_v001_f0.png",
+          "alphaBounds": null
+        },
+        {
+          "frame": 30,
+          "time": 0.5005004801147,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00004_Versus_MASTER_2048x2048_5994_v001_f30.png",
+          "alphaBounds": [
+            210,
+            635,
+            1786,
+            1430
+          ]
+        },
+        {
+          "frame": 90,
+          "time": 1.50150144034409,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00004_Versus_MASTER_2048x2048_5994_v001_f90.png",
+          "alphaBounds": [
+            345,
+            635,
+            1705,
+            1430
+          ]
+        },
+        {
+          "frame": 240,
+          "time": 4.00400384091758,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00004_Versus_MASTER_2048x2048_5994_v001_f240.png",
+          "alphaBounds": [
+            345,
+            635,
+            1705,
+            1430
+          ]
+        },
+        {
+          "frame": 300,
+          "time": 5.00500480114698,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00004_Versus_MASTER_2048x2048_5994_v001_f300.png",
+          "alphaBounds": [
+            521,
+            635,
+            1528,
+            1430
+          ]
+        },
+        {
+          "frame": 330,
+          "time": 5.50550528126168,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00004_Versus_MASTER_2048x2048_5994_v001_f330.png",
+          "alphaBounds": null
+        }
+      ],
+      "templateId": "T00004",
+      "safeZone": {
+        "bounds": [
+          304,
+          424,
+          1744,
+          1624
+        ],
+        "holdFrames": [
+          90,
+          275
+        ],
+        "checkedText": [
+          "TITLE | Versus"
+        ]
+      },
+      "blocked": [
+        "No 3D background or embossed logo is included."
+      ],
+      "verification": [
+        "hold frames pixel-identical",
+        "all animation channel sample counts correct",
+        "text scale positive/uniform and rotation zero",
+        "PNG dimensions and alpha verified",
+        "start and post-exit alpha empty"
+      ]
+    },
+    {
+      "name": "T00005_UnitedKingdom_MASTER_2048x2048_5994_v001",
+      "id": 881,
+      "width": 2048,
+      "height": 2048,
+      "frameRate": 59.9400024414062,
+      "duration": 6.00600600600601,
+      "workAreaStart": 0,
+      "coverage": "Country/city title with character reveal, open bracket stroke, sliding shards and a stylized layered vector UK flag badge. Space above title reserved for future portrait.",
+      "export": {
+        "path": "C:\\dev\\v4d\\venue4d-eco\\Design\\Tests\\T00005_UnitedKingdom_MASTER_2048x2048_5994_v001.v4do",
+        "layers": 16,
+        "frames": 362,
+        "fonts": null
+      },
+      "fonts": [
+        {
+          "layer": "LABEL | Lower city",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 24
+        },
+        {
+          "layer": "LABEL | Upper city",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 24
+        },
+        {
+          "layer": "LABEL | City",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 96.8716125488281
+        },
+        {
+          "layer": "TITLE | Country",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 244.349304199219
+        }
+      ],
+      "references": [
+        {
+          "frame": 0,
+          "time": 0,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00005_UnitedKingdom_MASTER_2048x2048_5994_v001_f0.png",
+          "alphaBounds": null
+        },
+        {
+          "frame": 30,
+          "time": 0.5005004801147,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00005_UnitedKingdom_MASTER_2048x2048_5994_v001_f30.png",
+          "alphaBounds": [
+            353,
+            630,
+            1695,
+            1450
+          ]
+        },
+        {
+          "frame": 90,
+          "time": 1.50150144034409,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00005_UnitedKingdom_MASTER_2048x2048_5994_v001_f90.png",
+          "alphaBounds": [
+            353,
+            630,
+            1695,
+            1451
+          ]
+        },
+        {
+          "frame": 240,
+          "time": 4.00400384091758,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00005_UnitedKingdom_MASTER_2048x2048_5994_v001_f240.png",
+          "alphaBounds": [
+            353,
+            630,
+            1695,
+            1451
+          ]
+        },
+        {
+          "frame": 300,
+          "time": 5.00500480114698,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00005_UnitedKingdom_MASTER_2048x2048_5994_v001_f300.png",
+          "alphaBounds": [
+            353,
+            630,
+            1695,
+            1451
+          ]
+        },
+        {
+          "frame": 330,
+          "time": 5.50550528126168,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00005_UnitedKingdom_MASTER_2048x2048_5994_v001_f330.png",
+          "alphaBounds": null
+        }
+      ],
+      "templateId": "T00005",
+      "safeZone": {
+        "bounds": [
+          304,
+          424,
+          1744,
+          1624
+        ],
+        "holdFrames": [
+          90,
+          275
+        ],
+        "checkedText": [
+          "LABEL | Lower city",
+          "LABEL | Upper city",
+          "LABEL | City",
+          "TITLE | Country"
+        ]
+      },
+      "blocked": [
+        "Portrait source cutout missing; images not supported by current .v4do profile. Textured flag background omitted. Flag badge is stylized, not a heraldic master."
+      ],
+      "verification": [
+        "hold frames pixel-identical",
+        "all animation channel sample counts correct",
+        "text scale positive/uniform and rotation zero",
+        "PNG dimensions and alpha verified",
+        "start and post-exit alpha empty"
+      ]
+    },
+    {
+      "name": "T00006_BreakingNews_MASTER_2048x2048_5994_v001",
+      "id": 1015,
+      "width": 2048,
+      "height": 2048,
+      "frameRate": 59.9400024414062,
+      "duration": 6.00600600600601,
+      "workAreaStart": 0,
+      "coverage": "Italic BREAKING reveal, thin right-aligned NEWS, five sequential yellow speed bars, two flat vector stars and text FOX RACEDAY lockup.",
+      "export": {
+        "path": "C:\\dev\\v4d\\venue4d-eco\\Design\\Tests\\T00006_BreakingNews_MASTER_2048x2048_5994_v001.v4do",
+        "layers": 14,
+        "frames": 362,
+        "fonts": null
+      },
+      "fonts": [
+        {
+          "layer": "BRAND | Raceday",
+          "font": "ProgramOT-Bold",
+          "fontSize": 108.594741821289
+        },
+        {
+          "layer": "BRAND | FOX",
+          "font": "ProgramOT-Black",
+          "fontSize": 102.565483093262
+        },
+        {
+          "layer": "TITLE | News",
+          "font": "AgencyFB-Reg",
+          "fontSize": 292.745697021484
+        },
+        {
+          "layer": "TITLE | Breaking",
+          "font": "ProgramNarOT-BlackItalic",
+          "fontSize": 393.020416259766
+        }
+      ],
+      "references": [
+        {
+          "frame": 0,
+          "time": 0,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00006_BreakingNews_MASTER_2048x2048_5994_v001_f0.png",
+          "alphaBounds": null
+        },
+        {
+          "frame": 30,
+          "time": 0.5005004801147,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00006_BreakingNews_MASTER_2048x2048_5994_v001_f30.png",
+          "alphaBounds": [
+            304,
+            695,
+            1844,
+            1341
+          ]
+        },
+        {
+          "frame": 90,
+          "time": 1.50150144034409,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00006_BreakingNews_MASTER_2048x2048_5994_v001_f90.png",
+          "alphaBounds": [
+            332,
+            656,
+            1660,
+            1497
+          ]
+        },
+        {
+          "frame": 240,
+          "time": 4.00400384091758,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00006_BreakingNews_MASTER_2048x2048_5994_v001_f240.png",
+          "alphaBounds": [
+            332,
+            656,
+            1660,
+            1497
+          ]
+        },
+        {
+          "frame": 300,
+          "time": 5.00500480114698,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00006_BreakingNews_MASTER_2048x2048_5994_v001_f300.png",
+          "alphaBounds": [
+            372,
+            607,
+            1752,
+            1497
+          ]
+        },
+        {
+          "frame": 330,
+          "time": 5.50550528126168,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00006_BreakingNews_MASTER_2048x2048_5994_v001_f330.png",
+          "alphaBounds": null
+        }
+      ],
+      "templateId": "T00006",
+      "safeZone": {
+        "bounds": [
+          304,
+          424,
+          1744,
+          1624
+        ],
+        "holdFrames": [
+          90,
+          275
+        ],
+        "checkedText": [
+          "BRAND | Raceday",
+          "BRAND | FOX",
+          "TITLE | News",
+          "TITLE | Breaking"
+        ]
+      },
+      "blocked": [
+        "Exact logo/font outlines, textured stars and background are not reproduced."
+      ],
+      "schemaVersion": 2,
+      "exporterSha256": "4A4D682511095A625F5A0F170F5F4337489420A2879B52673D6B274A49B2559E",
+      "verification": [
+        "hold frames pixel-identical",
+        "all animation channel sample counts correct",
+        "text scale positive/uniform and rotation zero",
+        "PNG dimensions and alpha verified",
+        "start and post-exit alpha empty"
+      ]
+    },
+    {
+      "name": "T00007_AskAnalyst_MASTER_2048x2048_5994_v001",
+      "id": 1095,
+      "width": 2048,
+      "height": 2048,
+      "frameRate": 59.9400024414062,
+      "duration": 6.00600600600601,
+      "workAreaStart": 0,
+      "coverage": "Two-level ASK THE / ANALYST title with native italic headline, three staggered red slashes, vector star and text FOX lockup. Light comp preview matte; output remains transparent.",
+      "export": {
+        "path": "C:\\dev\\v4d\\venue4d-eco\\Design\\Tests\\T00007_AskAnalyst_MASTER_2048x2048_5994_v001.v4do",
+        "layers": 10,
+        "frames": 362,
+        "fonts": null
+      },
+      "fonts": [
+        {
+          "layer": "BRAND | FOX",
+          "font": "ProgramOT-Black",
+          "fontSize": 102.565483093262
+        },
+        {
+          "layer": "TITLE | Analyst",
+          "font": "ProgramNarOT-BlackItalic",
+          "fontSize": 442.332580566406
+        },
+        {
+          "layer": "TITLE | Ask the",
+          "font": "AgencyFB-Reg",
+          "fontSize": 227.239944458008
+        }
+      ],
+      "references": [
+        {
+          "frame": 0,
+          "time": 0,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00007_AskAnalyst_MASTER_2048x2048_5994_v001_f0.png",
+          "alphaBounds": null
+        },
+        {
+          "frame": 30,
+          "time": 0.5005004801147,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00007_AskAnalyst_MASTER_2048x2048_5994_v001_f30.png",
+          "alphaBounds": [
+            326,
+            705,
+            1551,
+            1221
+          ]
+        },
+        {
+          "frame": 90,
+          "time": 1.50150144034409,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00007_AskAnalyst_MASTER_2048x2048_5994_v001_f90.png",
+          "alphaBounds": [
+            390,
+            668,
+            1644,
+            1412
+          ]
+        },
+        {
+          "frame": 240,
+          "time": 4.00400384091758,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00007_AskAnalyst_MASTER_2048x2048_5994_v001_f240.png",
+          "alphaBounds": [
+            390,
+            668,
+            1644,
+            1412
+          ]
+        },
+        {
+          "frame": 300,
+          "time": 5.00500480114698,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00007_AskAnalyst_MASTER_2048x2048_5994_v001_f300.png",
+          "alphaBounds": [
+            404,
+            619,
+            1648,
+            1412
+          ]
+        },
+        {
+          "frame": 330,
+          "time": 5.50550528126168,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00007_AskAnalyst_MASTER_2048x2048_5994_v001_f330.png",
+          "alphaBounds": null
+        }
+      ],
+      "templateId": "T00007",
+      "safeZone": {
+        "bounds": [
+          304,
+          424,
+          1744,
+          1624
+        ],
+        "holdFrames": [
+          90,
+          275
+        ],
+        "checkedText": [
+          "BRAND | FOX",
+          "TITLE | Analyst",
+          "TITLE | Ask the"
+        ]
+      },
+      "blocked": [
+        "FOX logo and dimensional star are editable approximations. Light striped background remains Unreal work."
+      ],
+      "schemaVersion": 2,
+      "exporterSha256": "4A4D682511095A625F5A0F170F5F4337489420A2879B52673D6B274A49B2559E",
+      "verification": [
+        "hold frames pixel-identical",
+        "all animation channel sample counts correct",
+        "text scale positive/uniform and rotation zero",
+        "PNG dimensions and alpha verified",
+        "start and post-exit alpha empty"
+      ]
+    },
+    {
+      "name": "T00008_IliaTopuria_MASTER_2048x2048_5994_v001",
+      "id": 1158,
+      "width": 2048,
+      "height": 2048,
+      "frameRate": 59.9400024414062,
+      "duration": 6.00600600600601,
+      "workAreaStart": 0,
+      "coverage": "ILIA / TOPURIA with sequential character reveals, opposing white rules, champion C badge and vector Georgia flag. Upper canvas available for future portrait.",
+      "export": {
+        "path": "C:\\dev\\v4d\\venue4d-eco\\Design\\Tests\\T00008_IliaTopuria_MASTER_2048x2048_5994_v001.v4do",
+        "layers": 13,
+        "frames": 362,
+        "fonts": null
+      },
+      "fonts": [
+        {
+          "layer": "BADGE | Champion",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 60
+        },
+        {
+          "layer": "TITLE | Last name",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 385.732849121094
+        },
+        {
+          "layer": "TITLE | First name",
+          "font": "AgencyFB-Reg",
+          "fontSize": 230.868957519531
+        }
+      ],
+      "references": [
+        {
+          "frame": 0,
+          "time": 0,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00008_IliaTopuria_MASTER_2048x2048_5994_v001_f0.png",
+          "alphaBounds": null
+        },
+        {
+          "frame": 30,
+          "time": 0.5005004801147,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00008_IliaTopuria_MASTER_2048x2048_5994_v001_f30.png",
+          "alphaBounds": [
+            339,
+            708,
+            1763,
+            1231
+          ]
+        },
+        {
+          "frame": 90,
+          "time": 1.50150144034409,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00008_IliaTopuria_MASTER_2048x2048_5994_v001_f90.png",
+          "alphaBounds": [
+            474,
+            708,
+            1574,
+            1425
+          ]
+        },
+        {
+          "frame": 240,
+          "time": 4.00400384091758,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00008_IliaTopuria_MASTER_2048x2048_5994_v001_f240.png",
+          "alphaBounds": [
+            474,
+            708,
+            1574,
+            1425
+          ]
+        },
+        {
+          "frame": 300,
+          "time": 5.00500480114698,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00008_IliaTopuria_MASTER_2048x2048_5994_v001_f300.png",
+          "alphaBounds": [
+            296,
+            708,
+            1752,
+            1425
+          ]
+        },
+        {
+          "frame": 330,
+          "time": 5.50550528126168,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00008_IliaTopuria_MASTER_2048x2048_5994_v001_f330.png",
+          "alphaBounds": null
+        }
+      ],
+      "templateId": "T00008",
+      "safeZone": {
+        "bounds": [
+          304,
+          424,
+          1744,
+          1624
+        ],
+        "holdFrames": [
+          90,
+          275
+        ],
+        "checkedText": [
+          "BADGE | Champion",
+          "TITLE | Last name",
+          "TITLE | First name"
+        ]
+      },
+      "blocked": [
+        "Portrait cutout missing and images unsupported by .v4do. Belt/3D background omitted. Georgian cross details simplified."
+      ],
+      "schemaVersion": 2,
+      "exporterSha256": "4A4D682511095A625F5A0F170F5F4337489420A2879B52673D6B274A49B2559E",
+      "verification": [
+        "hold frames pixel-identical",
+        "all animation channel sample counts correct",
+        "text scale positive/uniform and rotation zero",
+        "PNG dimensions and alpha verified",
+        "start and post-exit alpha empty"
+      ]
+    },
+    {
+      "name": "T00009_FullThrottle_MASTER_2048x2048_5994_v001",
+      "id": 1224,
+      "width": 2048,
+      "height": 2048,
+      "frameRate": 59.9400024414062,
+      "duration": 6.00600600600601,
+      "workAreaStart": 0,
+      "coverage": "Video-inspired FULL / THROTTLE with five sequential speed bars and vector stars. Browser inspection covered partial entrance and settled title. Six-second reusable entrance/hold/exit adaptation.",
+      "export": {
+        "path": "C:\\dev\\v4d\\venue4d-eco\\Design\\Tests\\T00009_FullThrottle_MASTER_2048x2048_5994_v001.v4do",
+        "layers": 13,
+        "frames": 362,
+        "fonts": null
+      },
+      "fonts": [
+        {
+          "layer": "BRAND | FOX",
+          "font": "ProgramOT-Black",
+          "fontSize": 102.565483093262
+        },
+        {
+          "layer": "TITLE | Throttle",
+          "font": "ProgramNarOT-BlackItalic",
+          "fontSize": 417.170135498047
+        },
+        {
+          "layer": "TITLE | Full",
+          "font": "AgencyFB-Reg",
+          "fontSize": 246.348297119141
+        }
+      ],
+      "references": [
+        {
+          "frame": 0,
+          "time": 0,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00009_FullThrottle_MASTER_2048x2048_5994_v001_f0.png",
+          "alphaBounds": null
+        },
+        {
+          "frame": 30,
+          "time": 0.5005004801147,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00009_FullThrottle_MASTER_2048x2048_5994_v001_f30.png",
+          "alphaBounds": [
+            310,
+            634,
+            1582,
+            1424
+          ]
+        },
+        {
+          "frame": 90,
+          "time": 1.50150144034409,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00009_FullThrottle_MASTER_2048x2048_5994_v001_f90.png",
+          "alphaBounds": [
+            361,
+            595,
+            1660,
+            1402
+          ]
+        },
+        {
+          "frame": 240,
+          "time": 4.00400384091758,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00009_FullThrottle_MASTER_2048x2048_5994_v001_f240.png",
+          "alphaBounds": [
+            361,
+            595,
+            1660,
+            1402
+          ]
+        },
+        {
+          "frame": 300,
+          "time": 5.00500480114698,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00009_FullThrottle_MASTER_2048x2048_5994_v001_f300.png",
+          "alphaBounds": [
+            394,
+            545,
+            1752,
+            1402
+          ]
+        },
+        {
+          "frame": 330,
+          "time": 5.50550528126168,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/T00009_FullThrottle_MASTER_2048x2048_5994_v001_f330.png",
+          "alphaBounds": null
+        }
+      ],
+      "templateId": "T00009",
+      "safeZone": {
+        "bounds": [
+          304,
+          424,
+          1744,
+          1624
+        ],
+        "holdFrames": [
+          90,
+          275
+        ],
+        "checkedText": [
+          "BRAND | FOX",
+          "TITLE | Throttle",
+          "TITLE | Full"
+        ]
+      },
+      "blocked": [
+        "Exact torn-mask animation, 3D stars, engine schematic and textured background outside profile. Editable FOX text substitutes the exact logo. Reference clip is about two seconds; this template intentionally adds hold and exit."
+      ],
+      "schemaVersion": 2,
+      "exporterSha256": "4A4D682511095A625F5A0F170F5F4337489420A2879B52673D6B274A49B2559E",
+      "verification": [
+        "hold frames pixel-identical",
+        "all animation channel sample counts correct",
+        "text scale positive/uniform and rotation zero",
+        "PNG dimensions and alpha verified",
+        "start and post-exit alpha empty"
+      ]
+    },
+    {
+      "name": "VT01_Boxing_2048x2048",
+      "id": 90,
+      "width": 2048,
+      "height": 2048,
+      "frameRate": 59.9400024414062,
+      "duration": 6.00600600600601,
+      "workAreaStart": 0,
+      "coverage": "Safe zone 1440x1200: L304 T424 R1744 B1624. Artwork enlarged uniformly 35% about (1024,1024). All settled text inside for frames 66-275. Guide omitted.",
+      "export": {
+        "path": "C:\\dev\\v4d\\venue4d-eco\\Design\\Tests\\VT01_Boxing_2048x2048.v4do",
+        "layers": 10,
+        "frames": 362,
+        "fonts": "ProgramNarOT-Black"
+      },
+      "fonts": [
+        {
+          "layer": "RECORD | MARTIN",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 34
+        },
+        {
+          "layer": "RECORD | AJAGBA",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 34
+        },
+        {
+          "layer": "LABEL | VS",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 34
+        },
+        {
+          "layer": "TITLE | MARTIN",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 305.880523681641
+        },
+        {
+          "layer": "TITLE | AJAGBA",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 303.791778564453
+        }
+      ],
+      "references": [
+        {
+          "frame": 0,
+          "time": 0,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT01_Boxing_2048x2048_f0.png",
+          "alphaBounds": null
+        },
+        {
+          "frame": 30,
+          "time": 0.5005004801147,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT01_Boxing_2048x2048_f30.png",
+          "alphaBounds": [
+            376,
+            531,
+            1983,
+            1443
+          ]
+        },
+        {
+          "frame": 90,
+          "time": 1.50150144034409,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT01_Boxing_2048x2048_f90.png",
+          "alphaBounds": [
+            376,
+            531,
+            1983,
+            1443
+          ]
+        },
+        {
+          "frame": 240,
+          "time": 4.00400384091758,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT01_Boxing_2048x2048_f240.png",
+          "alphaBounds": [
+            376,
+            531,
+            1983,
+            1443
+          ]
+        },
+        {
+          "frame": 300,
+          "time": 5.00500480114698,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT01_Boxing_2048x2048_f300.png",
+          "alphaBounds": [
+            376,
+            531,
+            1983,
+            1443
+          ]
+        },
+        {
+          "frame": 330,
+          "time": 5.50550528126168,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT01_Boxing_2048x2048_f330.png",
+          "alphaBounds": null
+        }
+      ],
+      "verification": [
+        "hold frames pixel-identical",
+        "all animation channel sample counts correct",
+        "text scale positive/uniform and rotation zero",
+        "PNG dimensions and alpha verified",
+        "start and post-exit alpha empty"
+      ]
+    },
+    {
+      "name": "VT02_Shapes_1080x1080",
+      "id": 177,
+      "width": 1080,
+      "height": 1080,
+      "frameRate": 30,
+      "duration": 6,
+      "workAreaStart": 0,
+      "coverage": "Concave polygon; 32-vertex ellipse approximation; separate fill/stroke layers; open stroke; shape position, nonuniform positive scale, rotation and opacity; label visible on [2,4) seconds.",
+      "export": {
+        "path": "C:\\dev\\v4d\\venue4d-eco\\Design\\Tests\\VT02_Shapes_1080x1080.v4do",
+        "layers": 6,
+        "frames": 181,
+        "fonts": "ProgramNarOT-Black"
+      },
+      "fonts": [
+        {
+          "layer": "LABEL | Boundaries",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 45
+        },
+        {
+          "layer": "TITLE | Shapes",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 82
+        }
+      ],
+      "references": [
+        {
+          "frame": 0,
+          "time": 0,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT02_Shapes_1080x1080_f0.png",
+          "alphaBounds": null
+        },
+        {
+          "frame": 15,
+          "time": 0.5,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT02_Shapes_1080x1080_f15.png",
+          "alphaBounds": [
+            49,
+            126,
+            963,
+            697
+          ]
+        },
+        {
+          "frame": 59,
+          "time": 1.96666666666667,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT02_Shapes_1080x1080_f59.png",
+          "alphaBounds": [
+            111,
+            126,
+            963,
+            697
+          ]
+        },
+        {
+          "frame": 60,
+          "time": 2,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT02_Shapes_1080x1080_f60.png",
+          "alphaBounds": [
+            111,
+            126,
+            963,
+            881
+          ]
+        },
+        {
+          "frame": 90,
+          "time": 3,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT02_Shapes_1080x1080_f90.png",
+          "alphaBounds": [
+            111,
+            126,
+            963,
+            881
+          ]
+        },
+        {
+          "frame": 119,
+          "time": 3.96666666666667,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT02_Shapes_1080x1080_f119.png",
+          "alphaBounds": [
+            111,
+            126,
+            963,
+            881
+          ]
+        },
+        {
+          "frame": 120,
+          "time": 4,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT02_Shapes_1080x1080_f120.png",
+          "alphaBounds": [
+            111,
+            126,
+            963,
+            697
+          ]
+        },
+        {
+          "frame": 165,
+          "time": 5.5,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT02_Shapes_1080x1080_f165.png",
+          "alphaBounds": null
+        }
+      ],
+      "verification": [
+        "all animation channel sample counts correct",
+        "text scale positive/uniform and rotation zero",
+        "PNG dimensions and alpha verified",
+        "start and post-exit alpha empty"
+      ]
+    },
+    {
+      "name": "VT03_Type_1080x1920",
+      "id": 221,
+      "width": 1080,
+      "height": 1920,
+      "frameRate": 24,
+      "duration": 6,
+      "workAreaStart": 0,
+      "coverage": "Short/long titles, narrow/wide glyphs, numbers, punctuation and kerning pairs. One square range selector per row with staggered start. Text positive uniform scale, position, opacity; rotation always zero.",
+      "export": {
+        "path": "C:\\dev\\v4d\\venue4d-eco\\Design\\Tests\\VT03_Type_1080x1920.v4do",
+        "layers": 9,
+        "frames": 145,
+        "fonts": "ProgramNarOT-Black"
+      },
+      "fonts": [
+        {
+          "layer": "TRANSFORM | Uniform only",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 56
+        },
+        {
+          "layer": "LABEL | Coverage",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 52
+        },
+        {
+          "layer": "TYPE | KERNING",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 80
+        },
+        {
+          "layer": "TYPE | PUNCTUATION",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 65
+        },
+        {
+          "layer": "TYPE | NUMBERS",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 110
+        },
+        {
+          "layer": "TYPE | WIDE",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 100
+        },
+        {
+          "layer": "TYPE | NARROW",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 110
+        },
+        {
+          "layer": "TYPE | LONG",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 49
+        },
+        {
+          "layer": "TYPE | SHORT",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 180
+        }
+      ],
+      "references": [
+        {
+          "frame": 0,
+          "time": 0,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT03_Type_1080x1920_f0.png",
+          "alphaBounds": null
+        },
+        {
+          "frame": 12,
+          "time": 0.5,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT03_Type_1080x1920_f12.png",
+          "alphaBounds": [
+            88,
+            76,
+            500,
+            1791
+          ]
+        },
+        {
+          "frame": 36,
+          "time": 1.5,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT03_Type_1080x1920_f36.png",
+          "alphaBounds": [
+            88,
+            76,
+            660,
+            1761
+          ]
+        },
+        {
+          "frame": 96,
+          "time": 4,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT03_Type_1080x1920_f96.png",
+          "alphaBounds": [
+            88,
+            76,
+            660,
+            1761
+          ]
+        },
+        {
+          "frame": 120,
+          "time": 5,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT03_Type_1080x1920_f120.png",
+          "alphaBounds": [
+            88,
+            76,
+            500,
+            1731
+          ]
+        },
+        {
+          "frame": 132,
+          "time": 5.5,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT03_Type_1080x1920_f132.png",
+          "alphaBounds": null
+        }
+      ],
+      "verification": [
+        "hold frames pixel-identical",
+        "all animation channel sample counts correct",
+        "text scale positive/uniform and rotation zero",
+        "PNG dimensions and alpha verified",
+        "start and post-exit alpha empty"
+      ]
+    },
+    {
+      "name": "VT04_ScreenPass_2048x2048",
+      "id": 1,
+      "width": 2048,
+      "height": 2048,
+      "frameRate": 59.9400024414062,
+      "duration": 30.03003003003,
+      "workAreaStart": 0,
+      "coverage": "SCREEN PASS refitted uniformly to 70% around original artwork center. All 11 artwork layers within centered 1440x1200 guide for hold frames 90-407. Original key times retained; position and scale values, spatial tangents and temporal speeds scaled.",
+      "export": {
+        "path": "C:\\dev\\v4d\\venue4d-eco\\Design\\Tests\\VT04_ScreenPass_2048x2048.v4do",
+        "layers": 11,
+        "frames": 482,
+        "fonts": "ProgramNarOT-Black"
+      },
+      "fonts": [
+        {
+          "layer": "TITLE | PASS",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 660
+        },
+        {
+          "layer": "TITLE | SCREEN",
+          "font": "ProgramNarOT-Black",
+          "fontSize": 647.443603515625
+        }
+      ],
+      "references": [
+        {
+          "frame": 0,
+          "time": 0,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT04_ScreenPass_2048x2048_f0.png",
+          "alphaBounds": null
+        },
+        {
+          "frame": 30,
+          "time": 0.5005004801147,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT04_ScreenPass_2048x2048_f30.png",
+          "alphaBounds": [
+            403,
+            475,
+            1629,
+            1573
+          ]
+        },
+        {
+          "frame": 90,
+          "time": 1.50150144034409,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT04_ScreenPass_2048x2048_f90.png",
+          "alphaBounds": [
+            407,
+            475,
+            1641,
+            1573
+          ]
+        },
+        {
+          "frame": 180,
+          "time": 3.00300288068819,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT04_ScreenPass_2048x2048_f180.png",
+          "alphaBounds": [
+            407,
+            475,
+            1641,
+            1573
+          ]
+        },
+        {
+          "frame": 360,
+          "time": 6.00600576137638,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT04_ScreenPass_2048x2048_f360.png",
+          "alphaBounds": [
+            407,
+            475,
+            1641,
+            1573
+          ]
+        },
+        {
+          "frame": 420,
+          "time": 7.00700672160577,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT04_ScreenPass_2048x2048_f420.png",
+          "alphaBounds": [
+            404,
+            475,
+            1629,
+            1573
+          ]
+        },
+        {
+          "frame": 450,
+          "time": 7.50750720172047,
+          "path": "C:/dev/v4d/venue4d-eco/Saved/Validation/AE-Tests/VT04_ScreenPass_2048x2048_f450.png",
+          "alphaBounds": null
+        }
+      ],
+      "verification": [
+        "all animation channel sample counts correct",
+        "text scale positive/uniform and rotation zero",
+        "PNG dimensions and alpha verified",
+        "start and post-exit alpha empty"
+      ]
+    }
+  ],
+  "negative": [
+    {
+      "name": "VN01_Bezier",
+      "id": 360,
+      "expected": "Bezier paths",
+      "rejected": true,
+      "diagnostic": "Error: EXPORT STOPPED\nUNSUPPORTED | Bezier: Bezier paths are not supported yet",
+      "sentinelPath": "C:\\dev\\v4d\\venue4d-eco\\Design\\Tests\\VN01_Bezier.sentinel.v4do",
+      "sentinelUnchanged": true,
+      "pass": true,
+      "sha256": "d67ce73d911b1df0cb0726f26327ecbc02a6ee3cb341c71d2a8d6645ed8efe7e"
+    },
+    {
+      "name": "VN02_Effect",
+      "id": 373,
+      "expected": "effect",
+      "rejected": true,
+      "diagnostic": "Error: EXPORT STOPPED\nUNSUPPORTED | Blur: effect Gaussian Blur",
+      "sentinelPath": "C:\\dev\\v4d\\venue4d-eco\\Design\\Tests\\VN02_Effect.sentinel.v4do",
+      "sentinelUnchanged": true,
+      "pass": true,
+      "sha256": "e5f484f2fe8890e49ef4b39e3963dafb570161e7ba1b56400496c7be3c16e41a"
+    },
+    {
+      "name": "VN03_Expression",
+      "id": 399,
+      "expected": "expressions are not supported",
+      "rejected": true,
+      "diagnostic": "Error: EXPORT STOPPED\nUNSUPPORTED | Expression: expressions are not supported in this profile",
+      "sentinelPath": "C:\\dev\\v4d\\venue4d-eco\\Design\\Tests\\VN03_Expression.sentinel.v4do",
+      "sentinelUnchanged": true,
+      "pass": true,
+      "sha256": "3b3a1ab08a43b723db41aaf64684ddb23b55e420190e1612de6fabb2e255d28c"
+    },
+    {
+      "name": "VN04_AnimatedVector",
+      "id": 425,
+      "expected": "animated shape content",
+      "rejected": true,
+      "diagnostic": "Error: EXPORT STOPPED\nUNSUPPORTED | Animated ellipse/Ellipse Path 1/Size: animated shape content is not in profile v1",
+      "sentinelPath": "C:\\dev\\v4d\\venue4d-eco\\Design\\Tests\\VN04_AnimatedVector.sentinel.v4do",
+      "sentinelUnchanged": true,
+      "pass": true,
+      "sha256": "1b3f2c910cc49e9ab3d3e4eba591a40bd2814a049fd304caaa789ccb69e274a7"
+    },
+    {
+      "name": "VN05_SelectorOffset",
+      "id": 438,
+      "expected": "selector must end at 100 with offset 0",
+      "rejected": true,
+      "diagnostic": "Error: EXPORT STOPPED\nUNSUPPORTED | Selector offset: selector must end at 100 with offset 0",
+      "sentinelPath": "C:\\dev\\v4d\\venue4d-eco\\Design\\Tests\\VN05_SelectorOffset.sentinel.v4do",
+      "sentinelUnchanged": true,
+      "pass": true,
+      "sha256": "117c835c27b4b3f50b700c1941c4d6ede3bd014e8e4e8be8e367447b1f35e0e0"
+    },
+    {
+      "name": "VN06_Footage",
+      "id": 464,
+      "expected": "unsupported layer type",
+      "rejected": true,
+      "diagnostic": "Error: EXPORT STOPPED\nUNSUPPORTED | Raster image: unsupported layer type",
+      "sentinelPath": "C:\\dev\\v4d\\venue4d-eco\\Design\\Tests\\VN06_Footage.sentinel.v4do",
+      "sentinelUnchanged": true,
+      "pass": true,
+      "sha256": "d9f13df55dadd3d6d952a2eded5e50617b03b52245b6a4c886f40e9cfa48cb2a"
+    }
+  ],
+  "boundaryAlpha": {
+    "59": false,
+    "60": true,
+    "119": true,
+    "120": false
+  },
+  "protectedFileBaselineHashes": {
+    "Design/v4d_screenpass.aep": "1889FD5E43A9AD48EBE65A4397A5BC2DCF6F6E187169B53797EB61D895FF1BA6",
+    "Design/screenpass.v4do": "64976934BF30EFC09E82D956F25405D3A67CF1CD9723C34C3584195C263EFA21",
+    "Plugins/VenueOverlay/Tools/AfterEffects/ExportOverlay.jsx": "E114C83AEAD49E3BB2449B6BEE3729229332BBECFE78FC91F96035E1814637E7"
+  },
+  "currentExporterSha256": "4A4D682511095A625F5A0F170F5F4337489420A2879B52673D6B274A49B2559E"
+}
